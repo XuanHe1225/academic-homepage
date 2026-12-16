@@ -1,0 +1,12 @@
+# Local copies and layout previews
+/baichen318.github.io/
+/photo-trials/
+/previews/
+/preview.html
+/version.js
+/profile.svg
+/homepage-template.zip
+
+# Desktop metadata
+.DS_Store
+Thumbs.db
